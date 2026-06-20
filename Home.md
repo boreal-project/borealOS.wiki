@@ -9,7 +9,7 @@ It aims to deliver a clean, optimized, and beautifully pre-configured desktop ex
 ## Quick Links
 
 - [Installation Guide](https://github.com/DamianDaniel/borealOS/wiki/Installation) — How to download and install BorealOS
-- [Supported Desktops](https://github.com/DamianDaniel/borealOS/wiki/Supported-Desktops) — KDE Plasma, XFCE, Sway, and TaigaWM
+- [Supported Desktops](https://github.com/DamianDaniel/borealOS/wiki/Supported-Desktops) — KDE Plasma, XFCE, Niri, and TaigaWM
 - [Repository Layout](https://github.com/DamianDaniel/borealOS/wiki/Repository-Layout) — Project structure and philosophy
 - [Building From Source](https://github.com/DamianDaniel/borealOS/wiki/Building-From-Source) — How to build your own ISO
 - [Configuration](https://github.com/DamianDaniel/borealOS/wiki/Configuration) — System & desktop setup
