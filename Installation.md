@@ -8,7 +8,7 @@ BorealOS provides **pre-configured ISOs** for different Desktop Environments / W
 
 ### Recommended Way: Use the Official ISO Selector
 
-Visit the **[BorealOS ISO Downloader](https://borealos.org/download)** (or wherever your future website will be hosted).
+Visit the **[BorealOS ISO Downloader]()** (or wherever your future website will be hosted).
 
 On the website you can:
 - Choose your preferred **Desktop Environment / Window Manager**:
