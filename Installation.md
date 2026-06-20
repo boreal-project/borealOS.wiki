@@ -63,9 +63,9 @@ You will boot into the live environment and will be able to choose between GUI a
 
 ## Installing to Disk
 
-1. Launch the **(Calamares) Installer**
- -> `GUI:` Calamares should be available on the desktop.
- -> `TTY:` Our terminal installer should start automatically.
+1. Launch the **(Calamares) Installer**.
+   - `GUI:` Calamares should be available on the desktop.
+   - `TTY:` Our terminal installer should start automatically.
 2. Follow the guided steps:
    - Select your language and region
    - Choose partitioning (Erase disk or Manual)
