@@ -59,11 +59,11 @@ Use **Rufus**, **balenaEtcher**, or **Ventoy**.
 3. Select the USB drive.
 4. At the bootloader, choose **"BorealOS Live"**.
 
-You will boot into the live environment with your chosen desktop.
+You will boot into the live environment and will be able to choose between GUI and TTY.
 
 ## Installing to Disk
 
-1. Launch the **Calamares Installer** (it should start automatically or be available on the desktop).
+1. Launch the **(Calamares) Installer** (`GUI:` Calamares should be available on desktop `TTY:` Our terminal installer should start automatically).
 2. Follow the guided steps:
    - Select your language and region
    - Choose partitioning (Erase disk or Manual)
@@ -73,7 +73,6 @@ You will boot into the live environment with your chosen desktop.
 ## Post-Installation
 
 After rebooting into the installed system:
-- Read the man pages: `man borealos`, etc.
 - Configure OpenRC services as needed.
 
 ## Troubleshooting
