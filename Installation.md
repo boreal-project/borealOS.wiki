@@ -1,5 +1,3 @@
-# Installation Guide
-
 Welcome! Installing **BorealOS** is designed to be straightforward.
 
 ## Download BorealOS
