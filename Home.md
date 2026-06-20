@@ -4,7 +4,7 @@
 
 It aims to deliver a clean, optimized, and beautifully pre-configured desktop experience for intermediate Linux users who value simplicity, performance, and documentation.
 
-![BorealOS Banner](https://github.com/DamianDaniel/borealOS/blob/main/background-ultrawide-logo-neue.png)
+
 
 ## Quick Links
 
