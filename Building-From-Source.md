@@ -4,7 +4,7 @@ This guide explains how to build your own **BorealOS** ISO from source.
 
 ## Prerequisites
 
-- At least 50GB of free disk space
+- About 50GB of free disk space
 - `git`, `sudo`, and basic build tools
 - Internet connection (for fetching packages)
 
