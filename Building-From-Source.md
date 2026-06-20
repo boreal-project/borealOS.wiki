@@ -10,23 +10,23 @@ This guide explains how to build your own **BorealOS** ISO from source.
 
 ## Build Steps
 
-1. **Clone the repository** (use the dev branch for latest changes):
+1. **Clone the repository**:
 
-```bash
+```shell
 git clone https://github.com/DamianDaniel/borealOS.git
 cd borealOS
-git checkout dev
 ```
 
 2. **Go to the installer directory**:
 
-```bash
+```shell
 cd src/installer
 ```
 
 3. **Run the build script**:
 
 ```bash
+chmod +x build-iso.sh
 ./build-iso.sh
 ```
 
