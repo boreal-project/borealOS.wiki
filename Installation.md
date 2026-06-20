@@ -21,7 +21,7 @@ On the website you can:
   - `fish` (user-friendly, with completions)
 - The site will generate and let you download the exact ISO matching your choices.
 
-## Alternative: Manual Download (when available)
+### Alternative: Manual Download (when available)
 
 When direct links are published, they will appear here and on the [Releases page](https://github.com/DamianDaniel/borealOS/releases).
 
