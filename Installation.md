@@ -21,8 +21,6 @@ On the website you can:
   - `fish` (user-friendly, with completions)
 - The site will generate and let you download the exact ISO matching your choices.
 
-> **Tip**: Start with **XFCE + sh** if you want the lightest experience.
-
 ## Alternative: Manual Download (when available)
 
 When direct links are published, they will appear here and on the [Releases page](https://github.com/DamianDaniel/borealOS/releases).
