@@ -27,6 +27,6 @@ It aims to deliver a clean, optimized, and beautifully pre-configured desktop ex
 
 ## Current Status
 
-BorealOS is in active early development. The repository is being structured and the build system (live-build + Calamares) is under heavy work.
+BorealOS is in active early development. The repository is being structured and the build system (live-build) is under heavy work.
 
 **First milestone**: An alpha release with all planned features for testing and bug-hunitng.
